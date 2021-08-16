@@ -1,10 +1,10 @@
 * ubuntu에 python3.8설치
 
-  sudo apt updatebq
-  sudo apt upgrade
-  sudo apt install software-properties-common
-  sudo apt update
-  sudo apt install ptyhon3.8
+ #  sudo apt updatebq
+ #  sudo apt upgrade
+ #  sudo apt install software-properties-common
+ #  sudo apt update
+ #  sudo apt install ptyhon3.8
 
 * python 기본버전 변경
   sudo update-alternatives --config python
