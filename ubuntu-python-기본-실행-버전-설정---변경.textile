@@ -1,0 +1,12 @@
+bq. * ubuntu에 python3.8설치
+
+bq.   sudo apt updatebq
+bq.   sudo apt upgrade
+bq.   sudo apt install software-properties-common
+bq.   sudo apt update
+bq.   sudo apt install ptyhon3.8
+
+bq. * python 기본버전 변경
+bq.   sudo update-alternatives --config python
+bq.   실행하여 원하는 python의 버전을 선택
+bq.   이후 터미널에 python입력하여 기본 python변경 적용되었는지 확인
