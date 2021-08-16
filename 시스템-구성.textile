@@ -3,7 +3,7 @@
 -유형 :  내부
 -이름 : NIC-01
 -VLAN ID 사용하지 않음
-
+>> NAT 네트워크 설정 참고 사이트
 https://docs.microsoft.com/ko-kr/virtualization/hyper-v-on-windows/user-guide/setup-nat-network
 
 2.WAS설치
