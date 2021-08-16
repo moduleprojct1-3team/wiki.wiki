@@ -5,7 +5,7 @@
 >> NAT 네트워크 설정 참고 사이트
 https://docs.microsoft.com/ko-kr/virtualization/hyper-v-on-windows/user-guide/setup-nat-network
 
-2.WAS설치
+2. WAS 설치
 -이름 : ubuntu20-WAS
 -세대 : 2
 -메모리 : 4GB(4096MB) 동적 메모리 사용하지 않음
@@ -15,3 +15,5 @@ https://docs.microsoft.com/ko-kr/virtualization/hyper-v-on-windows/user-guide/se
 -가상 하드디스크 위치 : C:\HpyerV\VHDX
 -가상 하드디스크 용량 : 30GB
 -운영체제 : Ubuntu 20.04.2 amd64
+
+3. WEB 설치
